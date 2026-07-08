@@ -1,0 +1,9 @@
+# Visual Studio Build Outputs
+x64/
+Debug/
+*.obj
+*.tlog
+*.log
+*.recipe
+*.ilk
+*.lastbuildstate
