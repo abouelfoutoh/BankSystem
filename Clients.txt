@@ -1,1 +1,0 @@
-1|Ali Ali|Invalid_Pass|12000

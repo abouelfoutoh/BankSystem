@@ -6,7 +6,7 @@
 #include "FileManager.h"
 #include "Phase02.h"
 using namespace std;
-//Adding Functions
+//Adding Functions 
 void addClient(FileManager& fm) {
     int id = FilesHelper::getLast("LastClient.txt") + 1;
     string name, pass;
