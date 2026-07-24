@@ -207,13 +207,15 @@ using **Visual Studio 2022**.
 
 # 📷 Screenshots
 
-You can add screenshots of:
 
 - Main Menu
+- <img width="221" height="126" alt="image" src="https://github.com/user-attachments/assets/763ff110-8a4b-4d2f-927c-e198af3c8394" />
 - Client Menu
+- <img width="311" height="149" alt="image" src="https://github.com/user-attachments/assets/79febd80-2dc0-4488-892b-be7e74e491d8" />
 - Employee Menu
+- <img width="242" height="124" alt="image" src="https://github.com/user-attachments/assets/7a9fe889-0ecc-42e5-b31d-f9dabb5109eb" />
 - Admin Menu
-- Login Screen
+- <img width="327" height="228" alt="image" src="https://github.com/user-attachments/assets/05670abc-aa2d-4fe9-a3a6-22ae93632441" />
 
 ---
 
