@@ -6,6 +6,7 @@
 #include "Parser.h"
 #include "Phase02.h"
 
+
     Employee::Employee(int id, string name, string password, double salary) : Person(id, name, password) {
         setSalary(salary);
     };
